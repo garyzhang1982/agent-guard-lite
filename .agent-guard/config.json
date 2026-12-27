@@ -1,0 +1,38 @@
+{
+  "_comment": "Agent Guard Lite configuration. The full kit adds more options.",
+  "mode": "enforce",
+  "protected_branches": [
+    "main",
+    "master",
+    "production",
+    "prod",
+    "release"
+  ],
+  "protected_paths": [
+    ".git",
+    ".agent-guard",
+    ".claude/settings.json"
+  ],
+  "extra_secret_globs": [],
+  "allowed_secret_globs": [],
+  "disabled_rules": [
+    "FS002",
+    "FS005",
+    "FS006",
+    "GIT002",
+    "GIT003",
+    "GIT004",
+    "GIT005",
+    "GIT006",
+    "GIT007",
+    "DB002",
+    "NET002",
+    "SEC002",
+    "CLD002",
+    "PKG001",
+    "GRD001"
+  ],
+  "allow_patterns": [],
+  "block_package_publish": true,
+  "log": true
+}
